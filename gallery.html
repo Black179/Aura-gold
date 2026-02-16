@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Aura Bridal Studio</title>
+    <meta name="description" content="View our portfolio of real brides, transformations, and elegant hairstyles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Aura Bridal Studio</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="contact.html#appointment" class="nav-link btn-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="page-title">Real Brides</h1>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="gallery_makeup.png" alt="Bridal Transformation">
+                    <div class="gallery-tag">Bridal Makeup</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_hair.png" alt="Bridal Hairstyle">
+                    <div class="gallery-tag">Hair Styling</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_full.png" alt="Full Look">
+                    <div class="gallery-tag">Complete Bridal Look</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_makeup.png" alt="Detailed Makeup">
+                    <div class="gallery-tag">Party Makeup</div>
+                </div>
+                <!-- Future Additions -->
+                <div class="gallery-item">
+                    <img src="hero.png" alt="Coming Soon" style="filter: grayscale(100%); opacity: 0.5;">
+                    <div class="gallery-tag">Coming Soon</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="hero.png" alt="Coming Soon" style="filter: grayscale(100%); opacity: 0.5;">
+                    <div class="gallery-tag">Coming Soon</div>
+                </div>
+            </div>
+
+            <!-- New Description Section Below Grid -->
+            <div class="gallery-description-section text-center"
+                style="margin-top: 5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                <h2 class="section-title" style="font-size: 2rem; margin-bottom: 2rem;">Our Artistry</h2>
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">
+                    At Aura Bridal Studio, we believe that every bride deserves to look like a masterpiece. Our approach
+                    combines
+                    **premium international products**, **advanced techniques**, and a **deep understanding of
+                    features** to craft looks that are not just beautiful, but timeless.
+                </p>
+                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <div
+                        style="flex: 1; min-width: 250px; background: var(--bg-card); padding: 2rem; border: 1px solid var(--border-color);">
+                        <h4 style="color: var(--accent-color); margin-bottom: 1rem;">Flawless Base</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-muted);">We focus on skin prep and HD
+                            foundations to ensure a glow that looks natural in person and stunning in high-resolution
+                            photography.</p>
+                    </div>
+                    <div
+                        style="flex: 1; min-width: 250px; background: var(--bg-card); padding: 2rem; border: 1px solid var(--border-color);">
+                        <h4 style="color: var(--accent-color); margin-bottom: 1rem;">Custom Styling</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-muted);">From traditional draping to modern hair
+                            artistry, every element is personalized to complement your outfit and personality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="contact section-padding bg-dark">
+        <div class="container">
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Aura Bridal Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
