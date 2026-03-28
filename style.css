@@ -801,3 +801,52 @@ h4 {
         font-size: 1.1rem;
     }
 }
+
+/* Scroll Animations */
+.animate-on-scroll {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+.slide-up {
+    transform: translateY(50px);
+}
+
+.slide-down {
+    transform: translateY(-50px);
+}
+
+.slide-left {
+    transform: translateX(50px);
+}
+
+.slide-right {
+    transform: translateX(-50px);
+}
+
+.scale-up {
+    transform: scale(0.9);
+}
+
+/* Delays to create stagger effect */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* In case users prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .animate-on-scroll {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
